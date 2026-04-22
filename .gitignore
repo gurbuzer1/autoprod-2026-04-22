@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.env
+
+# Node
+node_modules/
+.next/
+.env.local
+
+# Data
+backend/data/
+*.db
+chroma/
+
+# OS
+.DS_Store

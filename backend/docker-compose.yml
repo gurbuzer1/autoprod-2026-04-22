@@ -1,0 +1,18 @@
+version: "3.9"
+services:
+  backend:
+    build: .
+    container_name: contextpilot-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      API_KEY: ${API_KEY:-changeme-local-dev-secret}
+      DB_PATH: /data/contextpilot.db
+      CHROMA_PATH: /data/chroma
+    volumes:
+      - contextpilot_data:/data
+    env_file:
+      - .env
+volumes:
+  contextpilot_data:
